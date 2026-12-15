@@ -72,6 +72,4 @@ Este perfil acompanha minha jornada de aprendizado em programação.
 
 ⭐ Sinta-se à vontade para acompanhar meus projetos e minha evolução!
 
-<p align="center">
-  <img src="https://media1.tenor.com/m/-KAYu9CjSHwAAAAC/osaka-azumanga-daioh.gif" width="500">
-</p>
+
